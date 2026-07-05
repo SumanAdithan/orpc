@@ -1,0 +1,12 @@
+tutbo installation:
+  pnpm dlx create-turbo@latest .
+
+react installation:
+  pnpm dlx create-vite@latest web
+
+nest installation:
+  pnpm dlx @nestjs/cli new api --package-manager pnpm --skip-git
+
+  pnpm add @orpc/nest @orpc/openapi @orpc/server @orpc/zod swagger-ui-express
+
+  pnpm add @types/swagger-ui-express
