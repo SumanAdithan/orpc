@@ -10,3 +10,5 @@ nest installation:
   pnpm add @orpc/nest @orpc/openapi @orpc/server @orpc/zod swagger-ui-express
 
   pnpm add @types/swagger-ui-express
+
+ bunx @nestjs/cli new . --skip-install --skip-git
